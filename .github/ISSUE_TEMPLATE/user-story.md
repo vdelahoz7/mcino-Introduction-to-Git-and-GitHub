@@ -1,21 +1,31 @@
 ---
-name: Historia de usuario
-about: Plantilla para nuevas historias de usuario
-title: "[HU] "
-labels: feature
+name: User Story
+about: Create a new user story for the product backlog
+title: "[User Story] "
+labels: enhancement
 assignees: ''
 ---
 
-## Historia de usuario
-**Como** [tipo de usuario]
-**quiero** [acción]
-**para** [beneficio]
+**As a** [role]
+**I need** [function]
+**So that** [benefit]
 
-## Criterios de aceptación
-- [ ] Criterio 1
-- [ ] Criterio 2
+### Details and Assumptions
+* [document what you know]
+* [list any assumptions]
 
-## Estimación
-Puntos de historia:
+### Acceptance Criteria
 
-## Notas técnicas
+```gherkin
+Given [some context]
+When [certain action is taken]
+Then [the outcome of action is observed]
+```
+
+### Estimate
+Story points: [1, 2, 3, 5, 8]
+
+### Definition of Done
+- [ ] Code implemented and reviewed
+- [ ] Tests passing
+- [ ] Acceptance criteria met
